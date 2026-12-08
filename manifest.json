@@ -1,0 +1,17 @@
+{
+  "name": "커스텀 스위치 클리커 with mingamza",
+  "short_name": "스위치클리커",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#111526",
+  "theme_color": "#111526",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
